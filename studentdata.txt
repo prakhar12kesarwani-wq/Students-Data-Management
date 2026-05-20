@@ -1,0 +1,96 @@
+Roll no.:1
+Name:Prakhar Kesarwani
+age:19
+Course:Btech
+Branch:CSAI
+-------
+Roll no.:2
+Name:Mehul Kumar
+age:18
+Course:Btech
+Branch:CSE
+-------
+Roll no.:3
+Name:Aman Sharma
+age:19
+Course:Btech
+Branch:CSAIML
+-------
+Roll no.:4
+Name:Dev Kumar
+age:18
+Course:Btech
+Branch:CSAI
+-------
+Roll no.:5
+Name:Shivansh Omar
+age:19
+Course:Btech
+Branch:CSE
+-------
+Roll no.:6
+Name:Adeeb Abrar
+age:19
+Course:Btech
+Branch:CSE
+-------
+Roll no.:7
+Name:Tanay Mishra
+age:19
+Course:Btech
+Branch:CSE
+-------
+Roll no.:8
+Name:Susheem Maurya
+age:19
+Course:Btech
+Branch:CSAIML
+-------
+Roll no.:9
+Name:Aryan Singh
+age:19
+Course:Bteach
+Branch:CSE
+-------
+Roll no.:10
+Name:Priyanshu Singh
+age:19
+Course:B-TECH
+Branch:CSIT
+-------
+Roll no.:11
+Name:Pranav Gupta
+age:19
+Course:Btech
+Branch:CS-AI
+-------
+Roll no.:12
+Name:Karan Singh
+age:19
+Course:Btech
+Branch:Electrical
+-------
+Roll no.:13
+Name:Gaurav Srivastava
+age:19
+Course:Btech
+Branch:CSE
+-------
+Roll no.:14
+Name:Asmit Singh
+age:19
+Course:Btech
+Branch:CS-DS
+-------
+Roll no.:15
+Name:Prateek Baghel
+age:19
+Course:BTech
+Branch:Cse
+-------
+Roll no.:16
+Name:Adarsh Verma
+age:19
+Course:BTech
+Branch:CS-DS
+-------
